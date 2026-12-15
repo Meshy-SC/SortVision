@@ -1,6 +1,6 @@
 // Plays offline after the first visit. REVISION is the contents' own stamp: run
 // tools/stamp.mjs after any change to the site (tests/site.test.mjs checks it and the list).
-const REVISION = '24e0e2300893';
+const REVISION = 'e57d978ea1dc';
 const PREFIX = 'sortvision-glasses-';
 const CACHE = PREFIX + REVISION;
 const FILES = [
