@@ -1,20 +1,26 @@
-# SortVision Support — Android XR
+# SortVision Support — Android
 
-SortVision is a colour-sorting (water sort) puzzle game for Android XR devices, published by Meshy on Google Play.
+SortVision is a colour-sorting (water sort) puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-SortVision opens as a window in your space. Point at a tube with your hand (or look at it, or use a controller) and pinch to select it.
+On a phone or tablet, SortVision fills the screen and turns with the device, in portrait or landscape. Tap a tube to select it. Swipe in from the edge of the screen only to show the system bars.
+
+On a headset, SortVision opens as a window in your space. Point at a tube with your hand (or look at it, or use a controller) and pinch to select it.
 
 - **The goal:** sort the liquids so every colour ends up in a tube of its own. A level is solved when each tube holds one colour and no colour is split across two tubes.
-- **Pour:** pinch a tube to pick it up, then pinch another tube to pour its top colour into it. Pinch the raised tube again, or the empty space, to put it down.
+- **Pour:** tap (on a headset, pinch) a tube to pick it up, then tap another tube to pour its top colour into it. Tap the raised tube again, or the empty space, to put it down.
 - **Like onto like:** liquid only goes into an empty tube or onto the same colour, and only while there is room. Each tube holds four layers; as much as fits pours across.
 - **Mystery layers:** from the Gold world on, some layers are hidden behind a "?" until the liquid above them has been poured away.
 - **Undo** takes back your last pour and its move. There is no timer and there are no lives.
 - **Stars and score:** every pour is a move. Solving within the level's par earns three stars (10 points), within one and a half times par two stars (7 points), otherwise one star (5 points). Your best result on each level counts.
-- **Stuck?** The lightbulb plays the level's solution, pour by pour. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars: afterwards the level starts over for you to solve. Pinch the lightbulb again (it shows a square while playing) to stop.
-- **Back** closes a window, then leaves the level.
+- **Stuck?** The lightbulb plays the level's solution, pour by pour. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars: afterwards the level starts over for you to solve. Tap the lightbulb again (it shows a square while playing) to stop.
+- **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
@@ -37,7 +43,7 @@ SortVision opens as a window in your space. Point at a tube with your hand (or l
 
 ## Privacy
 
-See the [SortVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [SortVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
