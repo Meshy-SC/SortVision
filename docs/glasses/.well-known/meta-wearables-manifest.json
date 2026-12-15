@@ -4,6 +4,6 @@
   "description": "Pour coloured liquids between tubes until each tube holds one colour.",
   "appearance": {
     "theme_color": "#A88BFF",
-    "icon": {"src": "../icons/icon.svg", "type": "monochrome"}
+    "icon": {"src": "../icon.svg", "type": "monochrome"}
   }
 }

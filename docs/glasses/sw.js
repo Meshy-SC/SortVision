@@ -1,10 +1,10 @@
 // Plays offline after the first visit. REVISION is the contents' own stamp: run
 // tools/stamp.mjs after any change to the site (tests/site.test.mjs checks it and the list).
-const REVISION = 'e2d98acfbac2';
+const REVISION = '24e0e2300893';
 const PREFIX = 'sortvision-glasses-';
 const CACHE = PREFIX + REVISION;
 const FILES = [
-  './', './styles.css', './app.js', './audio.js', './board.js', './focus.js', './rules.js', './levels.json', './icons/icon.svg', './fonts/lilita_one.ttf',
+  './', './styles.css', './app.js', './audio.js', './board.js', './focus.js', './rules.js', './levels.json', './icon.svg', './fonts/lilita_one.ttf',
   './sounds/sound_select.mp3', './sounds/push_sound_effect.mp3', './sounds/sound_error.mp3', './sounds/sound_reset.mp3',
   './sounds/sound_undo.mp3', './sounds/sound_complete.mp3', './sounds/star.wav',
 ];
