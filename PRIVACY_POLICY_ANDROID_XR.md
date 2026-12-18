@@ -2,13 +2,15 @@
 
 - **App:** SortVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 15, 2026
+- **Last updated:** December 18, 2026
 
 ---
 
 ## Summary
 
-SortVision has no accounts, no servers, no advertising and no analytics.
+SortVision has no accounts of its own, no servers, no advertising and no analytics.
+
+SortVision has leaderboards through **Google Play Games**. If you are signed in to Play Games, the app sends your scores to Google, and other players see them with your Play Games profile name and picture (section 2.3).
 
 **What SortVision collects and processes:** your **SortVision in-app purchase data from Google Play**: the prices of the worlds and solution-credit packs in your currency, which worlds and packs your Google account bought in SortVision, a purchase reference (token) for each purchase, and whether each credit pack has been delivered. The app uses this data only to show prices, unlock what you bought and deliver your credits, and it handles it on your device. Payment itself happens in Google Play's own purchase screen, with your Google account: we never see your payment details, name or email address.
 
@@ -51,7 +53,18 @@ On an Android XR headset, SortVision is a window in your space. Android XR turns
 
 On every device, this is used on the spot and is never saved or sent.
 
-### 2.3 Emails you send us
+### 2.3 Leaderboards (Google Play Games)
+
+SortVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Iron World** to **Legend World** (your score in that world). Your score is the one the game shows: 10 points for a level solved with three stars, 7 with two and 5 with one.
+
+- **Signing in:** the leaderboards use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboards (the trophy button in the level browser). You can play without signing in: your scores then stay on your device.
+- **What is sent:** while you are signed in, when you solve a level and when the app starts, the app sends your total score and your world scores to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score on each board under your Play Games player ID.
+- **What other players see:** your scores with your Play Games profile name and picture, on SortVision's leaderboards in Google's Play Games screens, according to your Play Games profile's visibility settings.
+- **On your device:** the app does not save the leaderboards or other players' names.
+
+Google processes your Play Games profile, player ID and scores under [Google's Privacy Policy](https://policies.google.com/privacy) and the Play Games settings of your Google account.
+
+### 2.4 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
@@ -59,7 +72,7 @@ If you email us for support or to request deletion, we receive your email addres
 
 ## 3. Data Stored on Your Device
 
-To keep your game going, the app saves the following in its private storage on your device. It is not sent to us.
+To keep your game going, the app saves the following in its private storage on your device. It is not sent to us. Only your scores also go to Google Play Games, if you are signed in (section 2.3).
 
 - The levels you have solved, your fewest moves and best stars on each, and the level you last played
 - Your solution credits, and the levels whose solution you unlocked with them
@@ -82,6 +95,7 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your purchases** are stored by **Google**, as part of your Google account, under [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Your leaderboard scores** are stored by **Google** with your Play Games profile, and shown to other players (section 2.3).
 - **Your game progress** (section 3) is stored on your device, and in Android's backup if you have it turned on.
 - SortVision has **no servers, no database and no user accounts** of its own. Google Play Console shows us order records for our worlds and credit packs (an order number, the item, the price and the country) and the crash details described in section 4.
 - No data processors, service providers or partners other than Google have access to this data.
@@ -95,7 +109,8 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
 | Where you touch, look, point and pinch | Not kept: used on the spot. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. |
-| Emails you send us | While we handle your request (section 2.3). |
+| Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
+| Emails you send us | While we handle your request (section 2.4). |
 
 ---
 
@@ -111,9 +126,13 @@ You can delete it yourself, immediately: **uninstalling SortVision**, or clearin
 
 Your purchases are part of your Google account. You can manage or delete the data Google holds about your account with Google's own tools, described in [Google's Privacy Policy](https://policies.google.com/privacy). We hold no copy of this data.
 
+### Your leaderboard scores
+
+Your scores belong to your Play Games profile. You can delete your Play Games data for SortVision, or your whole Play Games profile, in your Google account's Play Games settings.
+
 ### Ask us
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we hide your entries from SortVision's leaderboards (give us your Play Games profile name so we can find them; Google lets developers hide a player's scores, and only you can delete them, as described above), delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
 
 We will not refuse a deletion request. No law requires us to keep any of this data.
 
@@ -135,19 +154,20 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your purchases to deliver what you bought. This is necessary to perform our contract with you.
+- Your scores go to Google Play Games only if you are signed in to Play Games, to run the leaderboards you see. This is our legitimate interest in providing the game you use.
 - We use your emails because you asked us something. This is our legitimate interest.
 
 ---
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play and the Google Play Billing library, for purchases: prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered (section 2.1).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: the Google Play Billing library, for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and the Google Play Games Services library, for the leaderboards (section 2.3).
 
 ---
 
 ## 10. System Permissions
 
-- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing library, used only for purchases with Google Play.
+- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing and Google Play Games Services libraries, used only for purchases and the leaderboards with Google Play.
 
 SortVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
 
@@ -155,19 +175,19 @@ SortVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-SortVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play Billing, described in section 2.
+SortVision contains **no advertising, no analytics and no tracking code**. We do not sell or rent your data. The only other party involved is Google, which runs Android, Android XR, Google Play, Google Play Billing and Google Play Games as described in section 2; your scores are shown to other players on Play Games (section 2.3).
 
 ---
 
 ## 12. Children
 
-SortVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. A parent or guardian can request deletion of a child's data as described in section 7.
+SortVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. It has no chat and no user-generated content; its only online feature apart from purchases is the Play Games leaderboards. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 
 ## 13. Security
 
-We keep no copy of your data on any server. The data on your device is kept in the app's private storage, which other apps cannot read.
+We keep no copy of your data on any server of ours. The data on your device is kept in the app's private storage, which other apps cannot read.
 
 ---
 
