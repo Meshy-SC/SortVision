@@ -5,7 +5,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Supported devices
 
-Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
+Android phones and tablets running Android 10 or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
