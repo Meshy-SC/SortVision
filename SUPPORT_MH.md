@@ -12,6 +12,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 - **Undo** takes back your last pour and its move. There is no timer and there are no lives.
 - **Stars and score:** every pour is a move. Solving within the level's par earns three stars (10 points), within one and a half times par two stars (7 points), otherwise one star (5 points). Your best result on each level counts.
 - **Stuck?** The lightbulb plays the level's solution, pour by pour. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars: afterwards the level starts over for you to solve. Select the lightbulb again (it shows a square while playing) to stop.
+- **In your room:** the cube button in a level puts its bottles in your own room, in mixed reality. Point at a bottle and pull the trigger or pinch, as in the window. The headset asks once to allow hand tracking, for playing with bare hands. The cube button there brings the window back.
 - Controllers and hands both work. Controller B or Y (Back) closes a window, then leaves the level.
 
 ## Worlds

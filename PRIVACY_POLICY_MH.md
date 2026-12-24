@@ -72,6 +72,8 @@ SortVision has eleven leaderboards: **All Worlds** (your total score) and one fo
 
 SortVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can pick up tubes, pour them and press buttons. This input is used only while you play.
 
+A level can also be played with its bottles standing in your room (the cube button). There the app itself follows your controllers, or your hands if you allow **hand tracking**: where they point, and whether you pull the trigger or pinch. It uses this only at that moment, to show the pointer and to pick up and pour the bottles. Nothing about your hands is saved or sent. You see your room through the headset's passthrough, which Meta Horizon OS draws.
+
 ### 2.6 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
@@ -87,6 +89,9 @@ To keep your game going, the app stores the following in its private storage on 
 - The worlds you own, as last confirmed by Meta, so that they open without a connection
 - Your music and sound settings
 - The identifiers of the credit packs already delivered, so that a pack is never added twice
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several levels won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored when you install SortVision again, on the same headset or another one. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
@@ -172,8 +177,9 @@ The game itself plays offline. The app uses the network only through Meta Horizo
 ## 10. System Permissions
 
 - **Internet (`INTERNET`):** used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the leaderboards and the ownership check.
+- **Hand tracking (`HAND_TRACKING`):** used only while a level's bottles stand in your room, so that you can point and pinch with bare hands (section 2.5). Meta Horizon OS asks you first. Without it you play with the controllers, or in the window.
 
-This is the only permission SortVision requests.
+SortVision requests no other permission.
 
 ---
 

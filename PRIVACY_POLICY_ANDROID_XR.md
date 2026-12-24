@@ -2,7 +2,7 @@
 
 - **App:** SortVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 24, 2026
 
 ---
 
@@ -49,7 +49,7 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 On a phone or tablet, the app receives where you tap on its screen, so that you can pick up tubes, pour them and press buttons.
 
-On an Android XR headset, SortVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps on that window, as on a touch screen: the app only receives where on its window you point and press, for the same purposes. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
+On an Android XR headset, SortVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps on that window, as on a touch screen: the app only receives where on its window you point and press, for the same purposes. A level can also be played with its bottles standing in your room (the cube button): Android XR then tells the app which bottle you point at and when you pinch or press. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
 
 On every device, this is used on the spot and is never saved or sent.
 
@@ -68,6 +68,16 @@ Google processes your Play Games profile, player ID and scores under [Google's P
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
+### 2.5 Your age range (Google Play)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts, the app asks Google Play whether such a law applies to you. Where none does, the app asks nothing more.
+
+- **What the app receives:** where a law applies, the app asks Google Play for your age range. Depending on your Google Play settings, Google may first ask you whether to share it. The app receives a range (such as 0 to 12, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboards are off (no scores are sent and the button is not shown) and the app never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the app's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Google handles your age information under [Google's Privacy Policy](https://policies.google.com/privacy).
+
 ---
 
 ## 3. Data Stored on Your Device
@@ -79,6 +89,9 @@ To keep your game going, the app saves the following in its private storage on y
 - The worlds your Google account owns, as last confirmed by Google Play, so that they open without a connection
 - The references of the credit packs already delivered, so that a pack is never added twice
 - Your music and sound settings
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when
+
+**Review prompt.** After several levels won in a row, the app may ask Google Play to show its own review prompt. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.
 
 **Android backup.** If backup is turned on for your Google account, Android may include this saved game in the backup Google keeps for you, so that it can be restored when you install SortVision again, on the same device or another one. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -110,6 +123,7 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 | Where you touch, look, point and pinch | Not kept: used on the spot. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. |
 | Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
+| Your age range | Not kept: in the app's memory until it closes (section 2.5). |
 | Emails you send us | While we handle your request (section 2.4). |
 
 ---
@@ -161,13 +175,13 @@ You can also complain to a data protection authority. In France, that is the CNI
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: the Google Play Billing library, for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and the Google Play Games Services library, for the leaderboards (section 2.3).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: the Google Play Billing library, for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and the Google Play Games Services library, for the leaderboards (section 2.3). When it starts, it also asks Google Play whether an age law applies to you (section 2.5).
 
 ---
 
 ## 10. System Permissions
 
-- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing and Google Play Games Services libraries, used only for purchases and the leaderboards with Google Play.
+- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing and Google Play Games Services libraries, used only for purchases, the leaderboards and the age range with Google Play.
 
 SortVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
 
@@ -181,7 +195,7 @@ SortVision contains **no advertising, no analytics and no tracking code**. We do
 
 ## 12. Children
 
-SortVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. It has no chat and no user-generated content; its only online feature apart from purchases is the Play Games leaderboards. A parent or guardian can request deletion of a child's data as described in section 7.
+SortVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age, with one exception: where Google Play tells the app that a player is under 13, the leaderboards and the review prompt are off (section 2.5). It has no chat and no user-generated content; its only online feature apart from purchases is the Play Games leaderboards. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 
