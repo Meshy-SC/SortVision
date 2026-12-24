@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SortVision</title>
-  <meta name="description" content="Pour coloured liquids between tubes until each tube holds one colour.">
+  <meta name="description" content="Pour coloured liquids between glass bottles until each bottle holds one colour.">
   <meta name="mrbd-web-app-capable" content="yes">
   <meta name="meta-wearables-domain-verification" content="v1:3893e2778d05ea335eef92a5c8f83df5">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
@@ -14,16 +14,23 @@
 <body>
   <p id="loading" role="status">SortVision</p>
 
-  <main data-view="levels" hidden>
+  <main data-view="worlds" hidden>
     <header><h1>SortVision</h1><span id="progress"></span></header>
+    <div id="worlds"></div>
+    <p id="world-info" class="info" aria-live="polite"></p>
+    <footer><button type="button" id="play"></button><button type="button" id="sound"></button><button type="button" id="help">How to play</button></footer>
+  </main>
+
+  <main data-view="levels" hidden>
+    <header><h1 id="world-title"></h1><span id="world-progress"></span></header>
     <div id="grid"></div>
-    <p id="level-name" aria-live="polite"></p>
-    <footer><button type="button" id="sound"></button><button type="button" id="help">How to play</button></footer>
+    <p id="level-info" class="info" aria-live="polite"></p>
   </main>
 
   <main data-view="play" hidden>
     <div id="table">
       <header><h1 id="title"></h1><span id="moves"></span></header>
+      <p id="tip" role="status" hidden></p>
       <div id="board"><canvas id="canvas" aria-hidden="true"></canvas><div id="tubes"></div></div>
       <footer>
         <button type="button" id="undo">Undo</button>
@@ -44,14 +51,16 @@
   <main data-view="help" hidden>
     <header><h1>How to play</h1></header>
     <ul>
-      <li>Sort the liquids so every colour ends up in a tube of its own.</li>
-      <li>Select a tube to pick it up, then another to pour into it.</li>
-      <li>Liquid only goes into an empty tube, or onto the same colour while there is room.</li>
+      <li>Sort the liquids so every colour ends up in a bottle of its own.</li>
+      <li>Select a bottle to pick it up, then another to pour into it.</li>
+      <li>Liquid only goes into an empty bottle, or onto the same colour while there is room.</li>
       <li>A <b>?</b> hides a layer until the liquid above it is gone.</li>
-      <li>Solve at par for three stars.</li>
+      <li>Solve at par for three stars. Any level can be played, in any order.</li>
     </ul>
-    <p class="small">Progress stays on these glasses. No account, no ads, no tracking. Version 26.0.8</p>
+    <p class="small">Progress stays on these glasses. No account, no ads, no tracking. Version 26.0.9</p>
     <footer><button type="button" id="help-close">Got it</button></footer>
   </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
 </body>
 </html>

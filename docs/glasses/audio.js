@@ -1,5 +1,5 @@
 // The game's own effects. Decoded after the first press: browsers keep audio silent until then.
-const FILES = {select: 'sound_select.mp3', push: 'push_sound_effect.mp3', error: 'sound_error.mp3', pour: 'sound_reset.mp3', undo: 'sound_undo.mp3', complete: 'sound_complete.mp3', star: 'star.wav'};
+const FILES = {select: 'sound_select.mp3', push: 'push_sound_effect.mp3', error: 'sound_error.mp3', pour: 'sound_reset.mp3', undo: 'sound_undo.mp3', complete: 'sound_complete.mp3', result: 'sound_result.mp3', star: 'star.wav'};
 let context = null;
 const buffers = {};
 

@@ -2,11 +2,11 @@
 
 - **App:** SortVision (the web app for Meta Ray-Ban Display glasses)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 15, 2026
+- **Last updated:** December 24, 2026
 
 ## Summary
 
-SortVision on the glasses has no account, no purchases, no advertising, no analytics and no server of ours. The game does not send your progress or anything else about you to us.
+SortVision on the glasses has no account, sells nothing, and has no advertising, no analytics and no server of ours. The game does not send your progress or anything else about you to us.
 
 ## 1. Who we are
 
@@ -17,6 +17,7 @@ This policy covers the SortVision web app for Meta AI glasses only. SortVision f
 ## 2. What the app stores on your glasses
 
 - your best number of moves on each level you solved
+- the level to go on with, so that Play takes you there
 - whether the sound is on or off
 - a copy of the game's own files, so that it works offline
 
