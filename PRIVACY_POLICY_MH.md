@@ -72,7 +72,7 @@ SortVision has eleven leaderboards: **All Worlds** (your total score) and one fo
 
 SortVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can pick up tubes, pour them and press buttons. This input is used only while you play.
 
-A level can also be played with its bottles standing in your room (the cube button). There the app itself follows your controllers, or your hands if you allow **hand tracking**: where they point, and whether you pull the trigger or pinch. It uses this only at that moment, to show the pointer and to pick up and pour the bottles. Nothing about your hands is saved or sent. You see your room through the headset's passthrough, which Meta Horizon OS draws.
+A level opens with its bottles standing in your room (the cube button changes to the window). There the app itself follows your controllers, or your hands if you allow **hand tracking**: where they point, and whether you pull the trigger or pinch. It uses this only at that moment, to show the pointer and to pick up and pour the bottles. Nothing about your hands is saved or sent. You see your room through the headset's passthrough, which Meta Horizon OS draws.
 
 ### 2.6 Emails you send us
 
