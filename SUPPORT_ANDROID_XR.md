@@ -11,7 +11,7 @@ Android phones and tablets running Android 10 or later (64-bit), and Android XR 
 
 On a phone or tablet, SortVision fills the screen and turns with the device, in portrait or landscape. Tap a tube to select it. Swipe in from the edge of the screen only to show the system bars.
 
-On a headset, SortVision opens as a window in your space. Point at a tube with your hand (or look at it, or use a controller) and pinch to select it. The cube button in a level puts its bottles in your room; press it again to bring them back to the window.
+On a headset, SortVision opens as a window in your space, and a level's bottles stand in your room. Point at a tube with your hand (or look at it, or use a controller) and pinch to select it. The cube button in a level brings its bottles into the window; press it again to put them back in your room.
 
 - **The goal:** sort the liquids so every colour ends up in a tube of its own. A level is solved when each tube holds one colour and no colour is split across two tubes.
 - **Pour:** tap (on a headset, pinch) a tube to pick it up, then tap another tube to pour its top colour into it. Tap the raised tube again, or the empty space, to put it down.

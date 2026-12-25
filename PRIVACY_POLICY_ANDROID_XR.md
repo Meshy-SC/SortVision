@@ -49,7 +49,7 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 On a phone or tablet, the app receives where you tap on its screen, so that you can pick up tubes, pour them and press buttons.
 
-On an Android XR headset, SortVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps on that window, as on a touch screen: the app only receives where on its window you point and press, for the same purposes. A level can also be played with its bottles standing in your room (the cube button): Android XR then tells the app which bottle you point at and when you pinch or press. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
+On an Android XR headset, SortVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps on that window, as on a touch screen: the app only receives where on its window you point and press, for the same purposes. A level opens with its bottles standing in your room (the cube button changes to the window): Android XR then tells the app which bottle you point at and when you pinch or press. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
 
 On every device, this is used on the spot and is never saved or sent.
 
